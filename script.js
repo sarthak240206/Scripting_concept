@@ -1,0 +1,12 @@
+var name = "Sarthak";
+var _name = "Sarthak Sanjay Salokhe";
+var $name = "Sarthak Salokhe";
+document.write(name);
+document.write("Full name = "+name+"<br>");
+document.write("name = "+name+"<br>");
+let age = 20;
+let Age = 23;
+document.write(age);
+document.write("age= "+Age+"<br>");
+const num = 10 ;
+document.write(num);
